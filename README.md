@@ -19,7 +19,6 @@
 ### 👨‍💻 Programming
 - Python
 - SQL
-- Basic Java
 
 ### 📊 Data Science
 - Pandas
